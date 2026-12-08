@@ -1,0 +1,12 @@
+/data/
+/output/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pdf
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
